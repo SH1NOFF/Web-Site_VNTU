@@ -1,0 +1,123 @@
+/* Селектори тегів */
+body {
+    margin: 0;
+    padding: 24px;
+    background-color: #f1eee7;
+    color: #272727;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+h1 {
+    margin: 0 auto;
+    max-width: 950px;
+    padding: 22px;
+    background-color: #293b4a;
+    color: white;
+    text-align: center;
+}
+
+h2 {
+    color: #293b4a;
+}
+
+p {
+    margin-top: 12px;
+    margin-bottom: 12px;
+}
+
+a {
+    color: #8b3e1e;
+}
+
+/* Селектори класу */
+.intro {
+    max-width: 950px;
+    margin: 12px auto;
+    text-align: center;
+}
+
+.site-nav {
+    max-width: 994px;
+    margin: 0 auto;
+    background-color: #182b3a;
+}
+
+.site-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.site-nav a {
+    display: block;
+    padding: 12px 14px;
+    color: white;
+    text-decoration: none;
+}
+
+.site-nav a:hover {
+    background-color: #b8562b;
+    color: white;
+}
+
+.site-nav a:active {
+    background-color: #f0bd53;
+    color: #182b3a;
+}
+
+.site-nav a[aria-current="page"] {
+    background-color: #8b3e1e;
+    color: white;
+}
+
+.page-content {
+    max-width: 950px;
+    margin: 22px auto;
+    padding: 22px;
+    background-color: white;
+    border: 1px solid #d4d0c8;
+}
+
+.car-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.spec-list li {
+    margin-bottom: 6px;
+}
+
+.source {
+    color: #555555;
+    font-size: 0.9em;
+}
+
+/* Селектори ID */
+#page-title {
+    letter-spacing: 1px;
+}
+
+#site-description {
+    color: #555555;
+}
+
+#catalog-title {
+    border-bottom: 2px solid #b8562b;
+    padding-bottom: 6px;
+}
+
+/* Оформлення таблиці каталогу */
+th,
+td {
+    padding: 10px;
+    border: 1px solid #b9b5ad;
+    text-align: left;
+}
+
+th {
+    background-color: #e8e0d4;
+    color: #293b4a;
+}

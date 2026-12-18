@@ -3,14 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <title>Classic Garage — класичні автомобілі</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Classic Garage</h1>
-    <p>Навчальний сайт про класичні та культові автомобілі.</p>
+    <h1 id="page-title">Classic Garage</h1>
+    <p id="site-description" class="intro">Навчальний сайт про класичні та культові автомобілі.</p>
 
-    <nav>
+    <nav class="site-nav">
         <ul>
-            <li><a href="index.html">Головна</a></li>
+            <li><a href="index.html" aria-current="page">Головна</a></li>
             <li><a href="mustang.html">Ford Mustang Boss 429</a></li>
             <li><a href="camaro.html">Chevrolet Camaro Z/28</a></li>
             <li><a href="charger.html">Dodge Charger R/T</a></li>
@@ -18,8 +19,9 @@
         </ul>
     </nav>
 
-    <h2>Автомобілі в каталозі</h2>
-    <table border="1">
+    <main class="page-content">
+    <h2 id="catalog-title">Автомобілі в каталозі</h2>
+    <table class="car-table">
         <tr>
             <th>Автомобіль</th>
             <th>Рік або період</th>
@@ -50,5 +52,6 @@
     <h2>Про сайт</h2>
     <p>Скористайтеся меню або посиланнями в таблиці, щоб перейти до опису автомобіля. Усі сторінки збережені в цій папці, тому навігація працює локально.</p>
     <p>Навчальна робота з веб-технологій.</p>
+    </main>
 </body>
 </html>
