@@ -92,6 +92,24 @@ a {
     margin-top: 0;
 }
 
+.gold-panel {
+    margin: 18px 0;
+    padding: 16px;
+    background-color: #f5e7b5;
+    border-left: 4px solid #b58a20;
+}
+
+.gold-panel h2 {
+    margin-top: 0;
+    color: #654b0a;
+}
+
+.history-note {
+    padding: 12px 14px;
+    background-color: #f1eee7;
+    border-left: 4px solid #293b4a;
+}
+
 .featured-culture {
     background-color: #182b3a;
     border-left-color: #b8562b;
