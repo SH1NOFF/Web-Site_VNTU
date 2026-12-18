@@ -81,6 +81,32 @@ a {
     border: 1px solid #d4d0c8;
 }
 
+.culture-section {
+    margin: 24px 0;
+    padding: 16px;
+    background-color: #f8f6f1;
+    border-left: 4px solid #8b3e1e;
+}
+
+.culture-section h2 {
+    margin-top: 0;
+}
+
+.featured-culture {
+    background-color: #182b3a;
+    border-left-color: #b8562b;
+    color: white;
+}
+
+.featured-culture h2 {
+    color: white;
+}
+
+.featured-culture .car-table {
+    background-color: white;
+    color: #272727;
+}
+
 .car-table {
     width: 100%;
     border-collapse: collapse;

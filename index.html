@@ -2,69 +2,96 @@
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
-    <title>Classic Garage — класичні автомобілі</title>
+    <title>Classic Garage — культури автомобілів</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <h1 id="page-title">Classic Garage</h1>
-    <p id="site-description" class="intro">Навчальний сайт про класичні та культові автомобілі.</p>
+    <p id="site-description" class="intro">Три автомобільні світи: японський тюнінг 90-х, американська класика та європейські спорткари.</p>
 
     <nav class="site-nav">
         <ul>
             <li><a href="index.html" aria-current="page">Головна</a></li>
-            <li><a href="mustang.html">Ford Mustang Boss 429</a></li>
-            <li><a href="camaro.html">Chevrolet Camaro Z/28</a></li>
-            <li><a href="charger.html">Dodge Charger R/T</a></li>
-            <li><a href="porsche911.html">Porsche 911</a></li>
+            <li><a href="#japan">Японський тюнінг</a></li>
+            <li><a href="#america">Американська класика</a></li>
+            <li><a href="#europe">Європейські авто</a></li>
         </ul>
     </nav>
 
     <main class="page-content">
-    <h2 id="catalog-title">Автомобілі в каталозі</h2>
-    <table class="car-table">
-        <tr>
-            <th>Автомобіль</th>
-            <th>Фото</th>
-            <th>Рік або період</th>
-            <th>Що в ньому особливого</th>
-        </tr>
-        <tr>
-            <td><a href="mustang.html">Ford Mustang Boss 429</a></td>
-            <td><img class="car-thumbnail" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Boss_429_Mustang_%2840132114043%29.jpg/960px-Boss_429_Mustang_%2840132114043%29.jpg" alt="Ford Mustang Boss 429 1969 року"></td>
-            <td>1969</td>
-            <td>Потужний V8 об'ємом 429 кубічних дюймів</td>
-        </tr>
-        <tr>
-            <td><a href="camaro.html">Chevrolet Camaro Z/28</a></td>
-            <td><img class="car-thumbnail" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/1969_Chevrolet_Camaro_Z28_1.jpg/960px-1969_Chevrolet_Camaro_Z28_1.jpg" alt="Chevrolet Camaro Z/28 1969 року"></td>
-            <td>1969</td>
-            <td>302 V8 і спортивна версія Z/28</td>
-        </tr>
-        <tr>
-            <td><a href="charger.html">Dodge Charger R/T</a></td>
-            <td><img class="car-thumbnail" src="https://upload.wikimedia.org/wikipedia/commons/6/61/1969_Dodge_Charger.jpg" alt="Dodge Charger R/T 1969 року"></td>
-            <td>1969</td>
-            <td>440 Magnum V8 та характерний кузов</td>
-        </tr>
-        <tr>
-            <td><a href="porsche911.html">Porsche 911</a></td>
-            <td><img class="car-thumbnail" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/1964_Porsche_911.jpg/960px-1964_Porsche_911.jpg" alt="Porsche 911 1964 року"></td>
-            <td>Перше покоління, з 1964 року</td>
-            <td>Шестициліндровий опозитний двигун ззаду</td>
-        </tr>
-    </table>
+        <section id="japan" class="culture-section featured-culture">
+            <h2>Японська тюнинг-культура 90-х</h2>
+            <p>Яскраві купе, турбодвигуни й нічне місто — настрій, який багатьом знайомий за іграми на кшталт Midnight Club. Тут головні герої — три різні японські спорткари.</p>
+            <table class="car-table">
+                <tr><th>Автомобіль</th><th>Фото</th><th>Період</th><th>Що запам'яталося</th></tr>
+                <tr>
+                    <td><a href="supra.html">Toyota Supra A80</a></td>
+                    <td><img class="car-thumbnail" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/1993_Toyota_Supra.jpg/960px-1993_Toyota_Supra.jpg" alt="Toyota Supra A80"></td>
+                    <td>з 1993 року</td><td>Рядний двигун 2JZ та версія з двома турбінами</td>
+                </tr>
+                <tr>
+                    <td><a href="skyline.html">Nissan Skyline GT-R R34</a></td>
+                    <td><img class="car-thumbnail" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Nissan_Skyline_GT-R_R34.jpg/960px-Nissan_Skyline_GT-R_R34.jpg" alt="Nissan Skyline GT-R R34"></td>
+                    <td>з 1999 року</td><td>RB26DETT і повний привід ATTESA E-TS</td>
+                </tr>
+                <tr>
+                    <td><a href="rx7.html">Mazda RX-7 FD</a></td>
+                    <td><img class="car-thumbnail" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Mazda-RX7-FD.jpg/960px-Mazda-RX7-FD.jpg" alt="Mazda RX-7 FD"></td>
+                    <td>з 1991 року</td><td>Компактний роторний двигун та легкий кузов</td>
+                </tr>
+            </table>
+        </section>
 
-    <h2>Джерела фотографій</h2>
-    <ul class="photo-credits">
-        <li>Mustang: John Bauld, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> — <a href="https://commons.wikimedia.org/wiki/File:Boss_429_Mustang_(40132114043).jpg">Wikimedia Commons</a>.</li>
-        <li>Camaro: Calreyn88, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> — <a href="https://commons.wikimedia.org/wiki/File:1969_Chevrolet_Camaro_Z28_1.jpg">Wikimedia Commons</a>.</li>
-        <li>Charger: Luc106, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> — <a href="https://commons.wikimedia.org/wiki/File:1969_Dodge_Charger.jpg">Wikimedia Commons</a>.</li>
-        <li>Porsche: Calreyn88, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> — <a href="https://commons.wikimedia.org/wiki/File:1964_Porsche_911.jpg">Wikimedia Commons</a>.</li>
-    </ul>
+        <section id="america" class="culture-section">
+            <h2>Американська класика</h2>
+            <p>Великі V8, довгий капот і машини, створені для прямих доріг.</p>
+            <table class="car-table">
+                <tr><th>Автомобіль</th><th>Фото</th><th>Рік</th><th>Що в ньому особливого</th></tr>
+                <tr>
+                    <td><a href="mustang.html">Ford Mustang Boss 429</a></td>
+                    <td><img class="car-thumbnail" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Boss_429_Mustang_%2840132114043%29.jpg/960px-Boss_429_Mustang_%2840132114043%29.jpg" alt="Ford Mustang Boss 429 1969 року"></td>
+                    <td>1969</td><td>Потужний V8 об'ємом 429 кубічних дюймів</td>
+                </tr>
+                <tr>
+                    <td><a href="camaro.html">Chevrolet Camaro Z/28</a></td>
+                    <td><img class="car-thumbnail" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/1969_Chevrolet_Camaro_Z28_1.jpg/960px-1969_Chevrolet_Camaro_Z28_1.jpg" alt="Chevrolet Camaro Z/28 1969 року"></td>
+                    <td>1969</td><td>Спортивна версія для перегонів Trans-Am</td>
+                </tr>
+                <tr>
+                    <td><a href="charger.html">Dodge Charger R/T</a></td>
+                    <td><img class="car-thumbnail" src="https://upload.wikimedia.org/wikipedia/commons/6/61/1969_Dodge_Charger.jpg" alt="Dodge Charger R/T 1969 року"></td>
+                    <td>1969</td><td>440 Magnum V8 та характерний кузов fastback</td>
+                </tr>
+            </table>
+        </section>
 
-    <h2>Про сайт</h2>
-    <p>Скористайтеся меню або посиланнями в таблиці, щоб перейти до опису автомобіля. Усі сторінки збережені в цій папці, тому навігація працює локально.</p>
-    <p>Навчальна робота з веб-технологій.</p>
+        <section id="europe" class="culture-section">
+            <h2>Європейські ікони</h2>
+            <p>Інша школа спортивних автомобілів — компактність, баланс і керованість.</p>
+            <table class="car-table">
+                <tr><th>Автомобіль</th><th>Фото</th><th>Період</th><th>Що в ньому особливого</th></tr>
+                <tr>
+                    <td><a href="porsche911.html">Porsche 911</a></td>
+                    <td><img class="car-thumbnail" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/1964_Porsche_911.jpg/960px-1964_Porsche_911.jpg" alt="Porsche 911 1964 року"></td>
+                    <td>перше покоління, з 1964 року</td><td>Опозитний шестициліндровий двигун ззаду</td>
+                </tr>
+            </table>
+        </section>
+
+        <h2>Джерела фотографій</h2>
+        <ul class="photo-credits">
+            <li>Supra — Calreyn88, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:1993_Toyota_Supra.jpg">Wikimedia Commons</a>.</li>
+            <li>Skyline — crash71100, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, <a href="https://commons.wikimedia.org/wiki/File:Nissan_Skyline_GT-R_R34.jpg">Wikimedia Commons</a>.</li>
+            <li>RX-7 — IFCAR, public domain, <a href="https://commons.wikimedia.org/wiki/File:Mazda-RX7-FD.jpg">Wikimedia Commons</a>.</li>
+            <li>Mustang — John Bauld, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Boss_429_Mustang_(40132114043).jpg">Wikimedia Commons</a>.</li>
+            <li>Camaro — Calreyn88, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:1969_Chevrolet_Camaro_Z28_1.jpg">Wikimedia Commons</a>.</li>
+            <li>Charger — Luc106, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/wiki/File:1969_Dodge_Charger.jpg">Wikimedia Commons</a>.</li>
+            <li>Porsche — Calreyn88, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:1964_Porsche_911.jpg">Wikimedia Commons</a>.</li>
+        </ul>
+
+        <h2>Про сайт</h2>
+        <p>Обирай автомобіль у потрібному розділі, щоб відкрити його короткий опис і характеристики.</p>
+        <p>Навчальна робота з веб-технологій.</p>
     </main>
 </body>
 </html>
