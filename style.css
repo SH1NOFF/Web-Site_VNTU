@@ -95,6 +95,32 @@ a {
     font-size: 0.9em;
 }
 
+.car-photo {
+    margin: 0 0 20px;
+}
+
+.car-photo img {
+    display: block;
+    max-width: 100%;
+    max-height: 360px;
+    height: auto;
+    border: 1px solid #d4d0c8;
+}
+
+.car-photo figcaption,
+.photo-credits {
+    color: #555555;
+    font-size: 0.9em;
+}
+
+.car-thumbnail {
+    display: block;
+    width: 120px;
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #d4d0c8;
+}
+
 /* Селектори ID */
 #page-title {
     letter-spacing: 1px;
