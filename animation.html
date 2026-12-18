@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Нічний заїзд — Classic Garage</title>
+    <link rel="stylesheet" href="style.css?v=5">
+    <script src="animation.js" defer></script>
+</head>
+<body>
+    <h1 id="page-title">Нічний заїзд</h1>
+    <p class="intro">Невелика інтерактивна сторінка Classic Garage. Керуй рухом автомобіля кнопками.</p>
+
+    <nav class="site-nav">
+        <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="index.html#japan">Японський тюнінг 90-х</a></li>
+            <li><a href="index.html#america">Американська класика</a></li>
+            <li><a href="index.html#europe">Європейські авто</a></li>
+            <li><a href="index.html#japan-legends">Команди й тюнери</a></li>
+            <li><a href="animation.html" aria-current="page">JS-анімація</a></li>
+            <li><a href="survey.html">Анкета</a></li>
+        </ul>
+    </nav>
+
+    <main class="page-content animation-page">
+        <section class="animation-card" aria-labelledby="scene-title">
+            <h2 id="scene-title">Дорога після заходу сонця</h2>
+            <p>Натисни «Старт», щоб машина рушила. Керуй нею за допомогою кнопок.</p>
+
+            <div class="drive-scene" id="driveScene">
+                <div class="scene-moon" aria-hidden="true"></div>
+                <div class="scene-star star-one" aria-hidden="true"></div>
+                <div class="scene-star star-two" aria-hidden="true"></div>
+                <div class="scene-star star-three" aria-hidden="true"></div>
+                <div class="road" id="road" aria-hidden="true"></div>
+
+                <div class="animated-car" id="animatedCar" role="img" aria-label="Помаранчевий автомобіль">
+                    <div class="headlight-glow" id="headlightGlow"></div>
+                    <div class="car-window"></div>
+                    <div class="car-body"></div>
+                    <div class="wheel wheel-back"><span></span></div>
+                    <div class="wheel wheel-front"><span></span></div>
+                </div>
+            </div>
+
+            <div class="drive-controls" aria-label="Керування анімацією">
+                <button type="button" id="startButton">Старт</button>
+                <button type="button" id="pauseButton">Пауза</button>
+                <button type="button" id="resetButton">На старт</button>
+                <button type="button" id="lightsButton">Увімкнути фари</button>
+            </div>
+            <p class="drive-status" id="driveStatus" role="status" aria-live="polite">Автомобіль готовий до поїздки.</p>
+        </section>
+
+        <section class="animation-notes">
+            <h2>Спробуй керування</h2>
+            <ul>
+                <li>«Старт» запускає рух і обертання коліс.</li>
+                <li>«Пауза» зупиняє рух автомобіля.</li>
+                <li>«На старт» повертає машину на початок дороги.</li>
+                <li>«Увімкнути фари» перемикає переднє світло.</li>
+            </ul>
+        </section>
+    </main>
+</body>
+</html>

@@ -191,3 +191,271 @@ th {
     background-color: #e8e0d4;
     color: #293b4a;
 }
+
+/* Сторінка з керованою JavaScript-анімацією */
+.animation-page {
+    max-width: 850px;
+}
+
+.animation-card,
+.animation-notes {
+    margin: 18px 0;
+    padding: 18px;
+    background-color: #f8f6f1;
+    border-left: 4px solid #b8562b;
+}
+
+.animation-card h2,
+.animation-notes h2 {
+    margin-top: 0;
+}
+
+.drive-scene {
+    position: relative;
+    height: 280px;
+    margin: 18px 0;
+    overflow: hidden;
+    background: linear-gradient(#17283a 0%, #39475b 67%, #6c6470 100%);
+    border: 1px solid #293b4a;
+}
+
+.scene-moon {
+    position: absolute;
+    top: 28px;
+    right: 12%;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background-color: #f4e7bf;
+    box-shadow: 0 0 24px rgba(244, 231, 191, 0.45);
+}
+
+.scene-star {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background-color: #fff5d8;
+}
+
+.star-one { top: 40px; left: 18%; }
+.star-two { top: 82px; left: 47%; }
+.star-three { top: 32px; left: 68%; }
+
+.road {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 86px;
+    background-color: #303239;
+    background-image: repeating-linear-gradient(90deg, transparent 0 42px, #f0cf7a 42px 82px, transparent 82px 124px);
+    background-size: 124px 5px;
+    background-repeat: repeat-x;
+    background-position: center 43px;
+    border-top: 3px solid #d4c8b0;
+}
+
+.animated-car {
+    position: absolute;
+    bottom: 50px;
+    left: 12px;
+    width: 138px;
+    height: 58px;
+    z-index: 2;
+}
+
+.car-body {
+    position: absolute;
+    right: 0;
+    bottom: 10px;
+    left: 0;
+    height: 27px;
+    border-radius: 18px 26px 8px 8px;
+    background: linear-gradient(#e98939, #b94e24);
+    border: 2px solid #75371f;
+}
+
+.car-window {
+    position: absolute;
+    z-index: 1;
+    top: 7px;
+    left: 42px;
+    width: 51px;
+    height: 22px;
+    border: 2px solid #75371f;
+    border-radius: 24px 22px 4px 4px;
+    background: linear-gradient(135deg, #b8d6df, #43596b);
+    clip-path: polygon(17% 0, 80% 0, 100% 100%, 0 100%);
+}
+
+.wheel {
+    position: absolute;
+    z-index: 3;
+    bottom: 0;
+    width: 26px;
+    height: 26px;
+    display: grid;
+    place-items: center;
+    border: 3px solid #18191c;
+    border-radius: 50%;
+    background-color: #bfc0bd;
+}
+
+.wheel span {
+    width: 8px;
+    height: 8px;
+    border: 2px solid #55585c;
+    border-radius: 50%;
+}
+
+.wheel-back { left: 19px; }
+.wheel-front { right: 18px; }
+
+.is-driving .wheel {
+    animation: wheel-spin 0.45s linear infinite;
+}
+
+.headlight-glow {
+    position: absolute;
+    z-index: 0;
+    top: 25px;
+    right: -58px;
+    width: 74px;
+    height: 18px;
+    opacity: 0;
+    background: linear-gradient(90deg, rgba(255, 239, 173, 0.55), rgba(255, 239, 173, 0));
+    clip-path: polygon(0 25%, 100% 0, 100% 100%, 0 75%);
+}
+
+.lights-on .headlight-glow {
+    opacity: 1;
+}
+
+.drive-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.drive-controls button {
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 4px;
+    background-color: #293b4a;
+    color: white;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+.drive-controls button:hover {
+    background-color: #b8562b;
+}
+
+.drive-controls button:focus-visible {
+    outline: 3px solid #f0bd53;
+    outline-offset: 2px;
+}
+
+.drive-status {
+    min-height: 1.6em;
+    font-weight: bold;
+    color: #293b4a;
+}
+
+.survey-page {
+    max-width: 800px;
+}
+
+.survey-card {
+    padding: 20px;
+    background-color: #f8f6f1;
+    border-left: 4px solid #8b3e1e;
+}
+
+.survey-card h2 {
+    margin-top: 0;
+}
+
+.survey-notice {
+    padding: 10px 12px;
+    background-color: #eee8dc;
+    border-left: 3px solid #293b4a;
+}
+
+#surveyForm {
+    display: grid;
+    gap: 10px;
+}
+
+#surveyForm > label {
+    margin-top: 8px;
+    font-weight: bold;
+}
+
+#surveyForm input[type="text"],
+#surveyForm input[type="email"],
+#surveyForm select,
+#surveyForm textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    border: 1px solid #b9b5ad;
+    border-radius: 3px;
+    background-color: white;
+    color: #272727;
+    font: inherit;
+}
+
+#surveyForm fieldset {
+    margin: 12px 0 4px;
+    padding: 14px;
+    border: 1px solid #b9b5ad;
+}
+
+#surveyForm legend {
+    padding: 0 6px;
+    color: #293b4a;
+    font-weight: bold;
+}
+
+#surveyForm fieldset label {
+    display: block;
+    margin: 5px 0;
+}
+
+#surveyForm input[type="radio"] {
+    margin-right: 6px;
+}
+
+#surveyForm button[type="submit"] {
+    justify-self: start;
+    margin-top: 10px;
+    padding: 11px 18px;
+    border: 0;
+    border-radius: 4px;
+    background-color: #293b4a;
+    color: white;
+    font: inherit;
+    cursor: pointer;
+}
+
+#surveyForm button[type="submit"]:hover {
+    background-color: #b8562b;
+}
+
+#surveyForm button[type="submit"]:disabled {
+    background-color: #777;
+    cursor: not-allowed;
+}
+
+@keyframes wheel-spin {
+    to { transform: rotate(360deg); }
+}
+
+@media (max-width: 600px) {
+    body { padding: 12px; }
+    .page-content { padding: 14px; }
+    .drive-scene { height: 245px; }
+    .animated-car { transform: scale(0.85); transform-origin: left bottom; }
+}

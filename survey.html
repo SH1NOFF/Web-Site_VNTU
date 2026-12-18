@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Автомобільне опитування — Classic Garage</title>
+    <link rel="stylesheet" href="style.css?v=5">
+    <script src="survey.js" defer></script>
+</head>
+<body>
+    <h1 id="page-title">Автомобільне опитування</h1>
+    <p class="intro">Допоможи розвивати Classic Garage: розкажи, які автомобілі та розділи тобі цікаві.</p>
+
+    <nav class="site-nav">
+        <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="index.html#japan">Японський тюнінг 90-х</a></li>
+            <li><a href="index.html#america">Американська класика</a></li>
+            <li><a href="index.html#europe">Європейські авто</a></li>
+            <li><a href="index.html#japan-legends">Команди й тюнери</a></li>
+            <li><a href="animation.html">JS-анімація</a></li>
+            <li><a href="survey.html" aria-current="page">Анкета</a></li>
+        </ul>
+    </nav>
+
+    <main class="page-content survey-page">
+        <section class="survey-card">
+            <h2>Твоя думка про класичні авто</h2>
+            <p id="surveyNotice" class="survey-notice" role="status" aria-live="polite">Відповіді зберігаються локально на комп'ютері, де запущено сайт.</p>
+
+            <form id="surveyForm" action="/survey" method="post">
+                <label for="respondentName">Ім'я</label>
+                <input id="respondentName" name="respondentName" type="text" maxlength="80" autocomplete="name" required>
+
+                <label for="respondentEmail">Email</label>
+                <input id="respondentEmail" name="respondentEmail" type="email" maxlength="120" autocomplete="email" required>
+
+                <fieldset>
+                    <legend>1. Яка автомобільна культура тобі найближча?</legend>
+                    <label><input type="radio" name="culture" value="Американська класика" required> Американська класика</label>
+                    <label><input type="radio" name="culture" value="Японський тюнінг 90-х"> Японський тюнінг 90-х</label>
+                    <label><input type="radio" name="culture" value="Європейські авто"> Європейські авто</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>2. Який автомобіль із каталогу обрав би для поїздки?</legend>
+                    <label><input type="radio" name="car" value="Ford Mustang Boss 429" required> Ford Mustang Boss 429</label>
+                    <label><input type="radio" name="car" value="Toyota Supra A80"> Toyota Supra A80</label>
+                    <label><input type="radio" name="car" value="BMW M3 E30"> BMW M3 E30</label>
+                    <label><input type="radio" name="car" value="Lancia Delta HF Integrale"> Lancia Delta HF Integrale</label>
+                </fieldset>
+
+                <label for="newSection">3. Який розділ варто додати до сайту?</label>
+                <select id="newSection" name="newSection" required>
+                    <option value="">Обери варіант</option>
+                    <option value="Автомобілі для ралі">Автомобілі для ралі</option>
+                    <option value="Японські тюнінг-ательє">Японські тюнінг-ательє</option>
+                    <option value="Європейські спорткари">Європейські спорткари</option>
+                    <option value="Американські маслкари">Американські маслкари</option>
+                </select>
+
+                <label for="comment">4. Що ще хотів би побачити на Classic Garage?</label>
+                <textarea id="comment" name="comment" rows="4" maxlength="500" required></textarea>
+
+                <button type="submit" id="submitSurvey">Надіслати відповіді</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
